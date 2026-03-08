@@ -1,7 +1,8 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-int main() {
+int main()
+{
     int a;
     int b;
     printf("Bonjour !\n");
@@ -18,4 +19,4 @@ int main() {
     printf("\t%d / %d = %.3f\n", a, b, a / (double)b);
     printf("Au revoir !\n");
     return 0;
-}  
+}
